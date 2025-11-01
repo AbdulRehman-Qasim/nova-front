@@ -1,0 +1,10 @@
+.pill {
+  border-radius: 9999px;
+  padding: 0.25rem 0.75rem;
+  background: linear-gradient(90deg, rgba(124,58,237,.15), rgba(37,99,235,.15));
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+.cardGradient {
+  background: radial-gradient(600px 300px at 50% -20%, rgba(124,58,237,.25), rgba(0,0,0,0));
+}
